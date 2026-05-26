@@ -1,4 +1,3 @@
-# Playwright_v1_2_FULL_FINAL_COMPLETE
 Playwright + Reqnroll Automation Framework (V1.2)
 📌 Overview
 This is a scalable and maintainable UI automation framework built using:

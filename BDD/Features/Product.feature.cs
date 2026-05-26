@@ -242,10 +242,12 @@ namespace Valli_Framework.BDD.Features
         [global::NUnit.Framework.TestAttribute()]
         [global::NUnit.Framework.DescriptionAttribute("Open product details")]
         [global::NUnit.Framework.CategoryAttribute("product")]
+        [global::NUnit.Framework.CategoryAttribute("smoke")]
         public async global::System.Threading.Tasks.Task OpenProductDetails()
         {
             string[] tagsOfScenario = new string[] {
-                    "product"};
+                    "product",
+                    "smoke"};
             global::System.Collections.Specialized.OrderedDictionary argumentsOfScenario = new global::System.Collections.Specialized.OrderedDictionary();
             string pickleIndex = "3";
             global::Reqnroll.ScenarioInfo scenarioInfo = new global::Reqnroll.ScenarioInfo("Open product details", null, tagsOfScenario, argumentsOfScenario, featureTags, pickleIndex);

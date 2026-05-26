@@ -24,7 +24,7 @@ Product related scenarios for the SauceDemo application
     When User removes the product "Sauce Labs Backpack" from the cart
     Then The cart badge shows "0"
 
-  @product
+  @product @smoke
   Scenario: Open product details
     When User opens the product "Sauce Labs Backpack"
     Then The product details for "Sauce Labs Backpack" are displayed
