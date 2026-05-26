@@ -125,11 +125,6 @@ Logs attached to reports
 🔹 End-to-End Flow
 Login → Select Product → Add to Cart → Checkout
 
-Uses:
-LoginPage.cs
-ProductPage.cs
-CartPage.cs
-
 ✅ Demonstrates reusable Page Object Model
 
 💡 Best Practice Highlight
